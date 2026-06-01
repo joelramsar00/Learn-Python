@@ -2,7 +2,7 @@
 
 # @see: https://www.learnpython.org/en/Lists
 # @see: https://docs.python.org/3/tutorial/introduction.html
-# @ee: https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
+# @see: https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
 
 Python knows a number of compound data types, used to group together
 other values. The most versatile is the list, which can be written as a
@@ -263,7 +263,7 @@ def test_list_comprehensions():
 
     # Call a method on each element.
     fresh_fruit = ['  banana', '  loganberry ', 'passion fruit  ']
-    clean_fresh_fruit = [weapon.strip() for weapon in fresh_fruit]
+    clean_fresh_fruit = [fruit.strip() for fruit in fresh_fruit]
     assert clean_fresh_fruit == ['banana', 'loganberry', 'passion fruit']
 
     # Create a list of 2-tuples like (number, square).
